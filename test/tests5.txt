@@ -1,0 +1,84 @@
+TC-001
+User should login with valid email and password 
+
+Precondition:
+User is registered.
+email: test@test.mail
+password: passworD_1!
+
+Steps to perform:
+1. Open https://github.com/
+2. Click on the "Sign in" link
+3. Fill in the "Username or email address" field with email (test@test.mail)
+4. Fill in the "Password" field with password
+5. Click the [Sign in] button
+
+Expected result: User account page is loaded
+
+TC-002
+User should not login with incorrect password
+
+Precondition:
+User is registered.
+username: testTest
+password: passworD_1!
+
+Steps to perform:
+1. Open https://github.com/
+2. Click on the "Sign in" link
+3. Fill in the "Username or email address" field with correct username
+4. Fill in the "Username or email address" with incorrect password (password_1!)
+5. Click the [Sign in] button
+
+Expected result: Error message "Incorrect username or password." is displayed
+
+TC-003
+User should not login with empty password
+
+Precondition:
+User is registered.
+username: testTest
+password: passworD_1!
+
+Steps to perform:
+1. Open https://github.com/
+2. Click on the "Sign in" link
+3. Fill in the "Username or email address" with username
+4. Click the [Sign in] button
+
+Expected result: Validation message is displayed. User is not redirected to the account page
+
+
+TC-004
+User should be redirected to the "Sign up" page after clicking on the "Create an account" link on the "Sign in" form
+
+
+Steps to perform:
+1. Open https://github.com/
+2. Click on the "Sign in" link
+3. Click the "Create an account" link
+4. Pay attention to the page
+
+Expected result: "Sign up" page is loaded after clicking on the "Create an account" link
+
+
+TC-005
+Search by the key words works correctly
+
+Steps to perform:
+1. Open https://github.com/
+2. Click on the "Search" field
+3. Enter key word "SSH"
+4. Click the [Search all in GitHub] field
+
+Expected result: Search results page contains results with "SSH"
+
+TC-006
+User should be able to learn about search syntax tips
+Steps to perform:
+1. Open https://github.com/
+2. Click on the "Search" field
+3. Click the "Search syntax tips" link
+4. Pay attention to the page
+
+Expected result: User should be redirected to the "Understanding GitHub Code Search syntax" page. 
